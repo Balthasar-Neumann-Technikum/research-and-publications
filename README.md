@@ -120,6 +120,11 @@ Conference contributions are documented separately from formal publications. Rel
   *CADCoM2024+ (Computer Aided Design Competence Modelling and Promotion 2024+)*.  
   Poster, 9th Technology Didactics Symposium of the Journal of Technical Education (JOTED), Technical University of Munich, Germany.  
   [Poster on ResearchGate](https://www.researchgate.net/publication/385164103_CADCoM2024_Computer_Aided_Design_Competence_Modelling_and_Promotion_2024)
+  
+- Eberhard Huester (2024).  
+  *Feedback Research in Technical Colleges of Mechanical Engineering (European Qualification Framework Level 6) in Germany*.  
+  Conference presentation, International Conference on Advances in Social Sciences, Education and Humanities (ICASSEH 2024), Istanbul, Türkiye (online participation).  
+  [Related conference paper](https://www.researchgate.net/publication/387136924_Feedback_Research_in_Technical_Colleges_of_Mechanical_Engineering_European_Qualification_Framework_Level_6_in_Germany)
 
 ### 2023
 
